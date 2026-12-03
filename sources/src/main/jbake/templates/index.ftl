@@ -10,7 +10,7 @@
             <div class="col-md-10">
                 <h1 class="display-4 fw-bold">Blog Better.</h1>
                 <p class="fs-4">Apache Roller is a Java-based, full-featured, multi-user and group-blog server suitable for blog sites large and small.</p>
-                <p><a class="btn btn-primary btn-lg" role="button" href="https://cwiki.apache.org/confluence/display/ROLLER/PoweredByRoller">Our Community &raquo;</a></p>
+                <p><a class="btn btn-primary btn-lg" role="button" href="/getinvolved/community.html">Our Community &raquo;</a></p>
             </div>
         </div>
     </div>

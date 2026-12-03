@@ -40,14 +40,14 @@ This page is not a tutorial. To update the website you will have to understand h
 
 1. Use Git to clone the roller-website repo, for example:
 
-    ```git clone https://git-wip-us.apache.org/repos/asf/roller-website.git```
+    ```git clone https://gitbox.apache.org/repos/asf/roller-website.git```
 
 2. Go to the roller-website directory, make sure you are on the asf-site branch:
 
     ```cd roller-website```
     ```git checkout asf-site```
 
-2.  Make your changes to Markdowna (.md) and FreeMarker (.ftl) files under the source directory.
+2.  Make your changes to Markdown (.md) and FreeMarker (.ftl) files under the source directory.
 
 3. Generate the website via Maven. Running mvn install will generate the website into the roller-website/content directory.
 

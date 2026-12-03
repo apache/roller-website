@@ -32,11 +32,11 @@
                 <li class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Project Info</a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="http://rollerweblogger.org/project">Team Blog</a></li>
-                        <li><a class="dropdown-item" href="http://cwiki.apache.org/confluence/display/ROLLER">Project Wiki</a></li>
+                        <li><a class="dropdown-item" href="https://rollerweblogger.org/project/">Team Blog</a></li>
+                        <li><a class="dropdown-item" href="https://cwiki.apache.org/confluence/display/ROLLER">Project Wiki (archive)</a></li>
                         <li><a class="dropdown-item" href="https://twitter.com/apache_roller">Twitter</a></li>
                         <li><a class="dropdown-item" href="https://www.openhub.net/p/roller">Open Hub Page</a></li>
-                        <li><a class="dropdown-item" href="https://cwiki.apache.org/confluence/display/ROLLER/Roller+Mailing+Lists">Mailing Lists</a></li>
+                        <li><a class="dropdown-item" href="/getinvolved/community.html">Mailing Lists</a></li>
                         <li><a class="dropdown-item" href="/project/whoweare.html">Who We Are</a></li>
                     </ul>
                 </li>
@@ -44,10 +44,9 @@
                     <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Get Involved</a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="https://issues.apache.org/jira/browse/ROL">Issue Tracker</a></li>
-                        <li><a class="dropdown-item" href="https://cwiki.apache.org/confluence/display/ROLLER/Developer+Resources">Development Information</a></li>
+                        <li><a class="dropdown-item" href="https://github.com/apache/roller/blob/master/CONTRIBUTING.md">How to Contribute</a></li>
                         <li><a class="dropdown-item" href="https://github.com/apache/roller">Browse Source</a></li>
-                        <li><a class="dropdown-item" href="https://builds.apache.org/job/Roller/">Jenkins CI</a></li>
-                        <li><a class="dropdown-item" href="https://sonarcloud.io/dashboard?id=roller-master">Sonar Analysis</a></li>
+                        <li><a class="dropdown-item" href="https://github.com/apache/roller/actions">CI Builds</a></li>
                         <li><a class="dropdown-item" href="/getinvolved/edit_website.html">Website Admin</a></li>
                     </ul>
                 </li>
@@ -106,7 +105,7 @@
 <ol>
 <li>
 <p>Use Git to clone the roller-website repo, for example:</p>
-<p><code>git clone https://git-wip-us.apache.org/repos/asf/roller-website.git</code></p>
+<p><code>git clone https://gitbox.apache.org/repos/asf/roller-website.git</code></p>
 </li>
 <li>
 <p>Go to the roller-website directory, make sure you are on the asf-site branch:</p>
@@ -114,7 +113,7 @@
 <code>git checkout asf-site</code></p>
 </li>
 <li>
-<p>Make your changes to Markdowna (.md) and FreeMarker (.ftl) files under the source directory.</p>
+<p>Make your changes to Markdown (.md) and FreeMarker (.ftl) files under the source directory.</p>
 </li>
 <li>
 <p>Generate the website via Maven. Running mvn install will generate the website into the roller-website/content directory.</p>
